@@ -1,6 +1,6 @@
 # Komari frontend maintenance
 
-Fork of komari-monitor/komari-web, based on 1.5.0-fix1 (3324844cfa347f18c83435f1ccf5634df7e5b768), as used by server 1.5.1.
+This development branch merges upstream komari-web 1.6.2 into the maintenance fork. The currently published server and Agent releases remain unchanged.
 
 Maintenance branch: https://github.com/yinpengfei/komari-web/tree/maint/1.5.1
 

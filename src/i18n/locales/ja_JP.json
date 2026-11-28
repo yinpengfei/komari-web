@@ -1,5 +1,22 @@
 {
+  "adminNavigation": {
+    "operations": "監視と運用",
+    "system": "システム設定",
+    "security": "アカウントとセキュリティ",
+    "site": "サイト設定",
+    "general": "一般設定",
+    "login": "ログイン認証",
+    "profile": "プロフィール",
+    "sessions": "ログインセッション",
+    "pluginSettings": "プラグイン設定",
+    "events": "イベント通知",
+    "pluginFeatures": "プラグイン機能",
+    "extensions": "外観とプラグイン"
+  },
   "about": {
+    "dependency_scope": "各プロジェクトのマニフェストに宣言された直接依存関係です。Web は開発依存を含み、自己参照を除外します。間接依存は集計に含みません。",
+    "development_dependency": "開発依存（マニフェストの分類）",
+    "twemoji_notice": "コード: MIT、画像: CC-BY-4.0、画像は未変更",
     "ai": "Komari プロジェクトの開発プロセスは、人工知能ツールの支援を受けています。これらのツールは、コード生成、リファクタリング、デバッグなどのタスクを実行するために使用され、開発効率とコード品質を向上させます。AI によって生成されたすべてのコードと提案は、人間の開発者によってレビューおよび検証されています。",
     "open_source": "Komari は MIT ライセンスに基づいてオープンソースであり、以下のオープンソースソフトウェアを使用して構築されています：",
     "open_source_title": "オープンソースソフトウェアライセンス",
@@ -78,6 +95,8 @@
       "tokenPlaceholder": "トークンを入力してください",
       "trafficLimit": "トラフィック制限",
       "trafficLimit_description": "ホームページのトラフィック進捗バーに使用され、0 Bに設定すると無効になります。",
+      "trafficLimitInvalid": "値を解析できません。100 GB / 512 MiB / 2T（最大 PB）のような形式に対応しています。",
+      "trafficLimitInvalidSave": "トラフィック閾値の形式を解析できません。先に修正してください。",
       "trafficLimitType": "統計方法",
       "trafficLimitType_down": "ダウンロードのみ",
       "trafficLimitType_max": "最大値を取る",
@@ -257,14 +276,6 @@
     "violet": "バイオレット",
     "yellow": "黄色"
   },
-  "command_clipboard": {
-    "add": "コマンドを追加",
-    "delete": "コマンドを削除",
-    "edit": "コマンドを編集",
-    "error_generic": "エラーが発生しました",
-    "error_loading": "コマンドの読み込みに失敗しました: {{message}}",
-    "title": "コマンドクリップボード"
-  },
   "common": {
     "about": "について",
     "action": "操作",
@@ -411,6 +422,54 @@
     "viewChart": "24時間チャートを表示",
     "yesterday": "昨日"
   },
+  "dashboardLayout": {
+    "cancelled": "移動をキャンセルしました",
+    "capacityCount": "{{count}} 台ノードの構成容量",
+    "cards": "カードを選択",
+    "compact": "標準",
+    "cores": "CPU コア",
+    "customize": "カスタマイズ",
+    "dropped": "カードを配置しました",
+    "editing": "レイアウトを編集",
+    "empty": "カードがありません",
+    "full": "全幅",
+    "height": "カードの高さ",
+    "hide": "{{name}}を非表示",
+    "keyboard": "スペースキーでカードを持ち上げ、矢印キーで移動し、もう一度スペースキーで配置、Escape キーでキャンセルします。",
+    "loadFailed": "レイアウトの読み込みに失敗しました。再試行",
+    "move": "{{name}}を移動",
+    "moved": "{{name}}を {{position}} 番目に移動しました",
+    "normal": "標準",
+    "notifications": "通知設定",
+    "picked": "{{name}}を持ち上げました",
+    "ram": "メモリ合計",
+    "reset": "デフォルトのレイアウトに戻す",
+    "saved": "ダッシュボードのレイアウトを保存しました",
+    "saveFailed": "保存に失敗しました。レイアウトは保存されていません。再試行してください。",
+    "selection": "{{count}} 枚のカードを選択しました",
+    "servers": "サーバー管理",
+    "short": "コンパクト",
+    "storage": "ディスク合計",
+    "tall": "高",
+    "terminal": "リモートワークベンチ",
+    "visibleNodes": "表示ノード数",
+    "visibleNodesCount": "{{count}} 台のノードを表示",
+    "wide": "幅広",
+    "widgets": {
+      "cpu": "CPU 使用率ランキング",
+      "database": "データベース使用量",
+      "disk": "ディスク負荷",
+      "expiry": "期限リマインダー",
+      "memory": "メモリ使用率ランキング",
+      "overview": "オンライン概要",
+      "ping": "ネットワーク品質",
+      "resources": "リソース容量",
+      "shortcuts": "クイック操作",
+      "traffic": "24時間トラフィック"
+    },
+    "width": "カードの幅",
+    "workspace": "マイダッシュボード"
+  },
   "database_migration": {
     "after": "移行後",
     "before": "移行前",
@@ -519,6 +578,17 @@
       "minimap": "ミニマップ",
       "no_symbols": "シンボルが見つかりません",
       "open_terminal_dock": "下部にターミナルを開く",
+      "open_with": "開き方",
+      "open_with_modes": {
+        "audio": "オーディオ",
+        "error": "エラー",
+        "image": "画像",
+        "office": "Office",
+        "pdf": "PDF",
+        "text": "テキスト",
+        "too_large": "サイズ超過",
+        "video": "ビデオ"
+      },
       "outline": "アウトライン",
       "paste": "貼り付け",
       "preview_failed": "このファイルをプレビューできません",
@@ -632,12 +702,6 @@
     "welcome_title": "Komari へようこそ"
   },
   "just_now": "たった今",
-  "loadAlert": {
-    "metric": "監視項目",
-    "ratio": "時間の割合",
-    "threshold_placeholder": "パーセンテージ、例えば80は80%を表します",
-    "title": "負荷アラート"
-  },
   "loading": "読み込み中...",
   "log": {
     "title": "ログ"
@@ -648,12 +712,39 @@
     "login_with_github": "GitHubでログイン",
     "password": "パスワード",
     "password_placeholder": "パスワードを入力してください",
+    "request_failed": "ログインに失敗しました。もう一度お試しください。",
     "title": "ログイン",
     "two_factor": "二要素認証",
     "username": "ユーザー名"
   },
   "logs": {
-    "title": "ログ"
+    "title": "ログ",
+    "filter_all_types": "すべての種類",
+    "filter_type": "種類で絞り込み",
+    "search_placeholder": "メッセージ・IP・UUID を検索",
+    "per_page": "表示件数",
+    "showing": "{{from}}–{{to}} / {{total}} 件を表示",
+    "no_entries": "ログはありません",
+    "load_failed": "ログの読み込みに失敗しました",
+    "empty": "まだログがありません",
+    "no_matches": "一致するログがありません",
+    "clear_filters": "絞り込みを解除",
+    "detail_title": "ログの詳細",
+    "field_time": "日時",
+    "field_ip": "IP",
+    "field_uuid": "UUID",
+    "field_type": "種類",
+    "field_message": "メッセージ",
+    "type": {
+      "info": "情報",
+      "warn": "警告",
+      "error": "エラー",
+      "login": "ログイン",
+      "logout": "ログアウト",
+      "terminal": "ターミナル",
+      "renewal": "更新",
+      "unknown": "不明"
+    }
   },
   "market": {
     "add_source": "ソースを追加",
@@ -752,9 +843,6 @@
     "general": {
       "title": "一般イベント"
     },
-    "load": {
-      "title": "負荷通知"
-    },
     "offline": {
       "cooldown": "クールダウン期間",
       "full_title": "オフライン通知設定",
@@ -766,6 +854,56 @@
       "title": "オフライン通知"
     },
     "title": "通知"
+  },
+  "notificationUpgrade": {
+    "acknowledge": "了解しました",
+    "configure": "設定へ移動",
+    "description": "1.6.0 より前のバージョンからアップグレードしました。通知チャネルに破壊的変更があり、再設定が必要です。通知チャネルの設定に移動して、再設定とテストを行い、アラートが正常に配信されることを確認してください。",
+    "title": "通知チャネルに破壊的変更が発生しました"
+  },
+  "onboarding": {
+    "finish": "了解しました",
+    "install": {
+      "action": "ノードを追加",
+      "add_description": "ここをクリックしてノードを作成し、ノードのデプロイボタンからインストールコマンドをコピーします。対象サーバーでコマンドを実行し、Agent がレポートを送信すると、ノードがオンラインになります。",
+      "add_title": "ノードを追加して Agent をインストール",
+      "description": "まだサーバーがありません。「サーバー」からノード管理に入り、サーバーにノードを追加してください。",
+      "title": "最初のサーバーを接続"
+    },
+    "markets": {
+      "action": "プラグインを閲覧",
+      "description": "テーママーケットでテーマを閲覧し、監視ページの外観を変更できます。インストール後は「テーマ」メニューから管理できます。",
+      "plugins_description": "プラグインマーケットにより多くのプラグイン機能を提供します。インストール後は「プラグイン」メニューからプラグインを管理・設定できます。",
+      "plugins_title": "プラグインで Komari を拡張",
+      "title": "テーママーケットを見る"
+    },
+    "next": "次へ",
+    "notifications": {
+      "action": "通知を設定",
+      "description": "ここで通知チャネルを追加してテストし、アラートを普段お使いのメッセージサービスに送信できます。",
+      "offline_description": "オフライン通知でアラートと遅延時間を設定し、一時的なネットワーク変動による通知を減らします。",
+      "offline_title": "サーバーがオフラインになったらすぐ通知",
+      "rules_description": "一般通知には、その他のアラートルールの設定入口があります。まず通知チャネルを設定し、必要に応じてルールを設定してください。",
+      "rules_title": "必要に応じて通知ルールを設定",
+      "title": "サーバーから能動的に通知を受け取る"
+    },
+    "previous": "前へ",
+    "progress": "クイックガイド · {{current}} / {{total}}",
+    "save_failed": "ガイドの記録を保存できませんでした。次回表示される場合があります。",
+    "skip": "ガイドをスキップ",
+    "terminal": {
+      "description": "ターミナル上部のタブを右クリックすると、追加の機能メニューが開きます。名前の変更、セッションの複製、タブカラーの設定、その他のセッションを閉じるなどが利用できます。",
+      "title": "ターミナルタブにはさらに多くの機能があります",
+      "tools_description": "同じ右クリックメニューには、テキスト検索、ターミナル内容のエクスポート、ファイル管理、エディター、リソース監視も提供されています。ガイドを閉じた後、タブを右クリックして試してください。",
+      "tools_title": "ファイル、検索、リソース監視"
+    },
+    "workbench": {
+      "action": "ワークベンチを開く",
+      "description": "サーバーがある場合、ここからワークベンチを開くことができます。ワークベンチ内のターミナルボタンをクリックしてサーバーを選択すると、リモートターミナルセッションを開始できます。",
+      "files_description": "ワークベンチではファイルの閲覧と編集も提供しており、リモートファイルのアップロード、ダウンロード、編集が可能です。ワークベンチボタンをクリックしてサーバーを選択すると、ファイルワークスペースに入れます。",
+      "files_title": "ファイル管理もここにあります",
+      "title": "リモートワークベンチを試す"
+    }
   },
   "operations": {
     "title": "運用",
@@ -789,6 +927,7 @@
     "config": "設定",
     "config_no_configurable_plugins": "設定項目のあるプラグインがありません",
     "config_no_items": "このプラグインには設定項目がありません",
+    "config_select_plugin": "左側から設定するプラグインを選択してください",
     "config_save_failed": "設定の保存に失敗しました",
     "config_saved": "設定を保存しました",
     "config_saved_and_reloaded": "設定を保存し、プラグインを再読み込みしました",
@@ -820,6 +959,16 @@
     "market_plugins": "プラグイン",
     "market_refresh_success": "プラグインソースを更新しました",
     "market_reinstall": "再インストール",
+    "market_category": "プラグインのカテゴリ",
+    "categories": {
+      "notification": "通知チャンネル",
+      "monitoring": "監視とアラート",
+      "network": "ネットワークとドメイン",
+      "security": "ログインとセキュリティ",
+      "integration": "データと連携",
+      "utility": "システムとツール",
+      "uncategorized": "未分類"
+    },
     "market_search": "プラグインを検索...",
     "market_uninstall_success": "プラグインをアンインストールしました",
     "market_update_required": "Komari の更新が必要です",
@@ -1267,6 +1416,7 @@
     },
     "missing_required_fields": "必須フィールドを入力してください: {{fieldNames}}",
     "notification": {
+      "channel_unavailable": "この通知チャネルは現在登録されていません。",
       "email": {
         "host": "SMTP サーバー",
         "password": "パスワード",
@@ -1299,7 +1449,8 @@
       "template_description": "Komariはメッセージ通知テンプレートに従って通知を送信します",
       "test_description": "テストメッセージを送信",
       "test_title": "テストメッセージを送信",
-      "title": "通知"
+      "title": "通知",
+      "unavailable": "利用不可"
     },
     "settings_save_failed": "設定の保存に失敗しました",
     "settings_saved": "設定が保存されました",
@@ -1418,26 +1569,6 @@
       "target": "移行先データベース",
       "target_description": "ローカル SQLite を使用するか、メトリクスをリモート MariaDB / MySQL / PostgreSQL に保存します。",
       "title": "監視データベースのアップグレード"
-    },
-    "xtermjs": {
-      "convert_eol": "EOL を変換",
-      "cursor_blink": "カーソル点滅",
-      "custom_css": "カスタム CSS",
-      "custom_css_description": "ルールを書くときは .terminal-page または .terminal-xterm-host の接頭辞を推奨します。",
-      "font_family": "フォントファミリー",
-      "font_size": "フォントサイズ",
-      "reset_defaults": "ローカルの既定値に戻す",
-      "scrollback": "スクロールバック",
-      "terminal_padding": "ターミナルの余白",
-      "theme_json": "テーマ JSON",
-      "theme_json_description": "ここでは terminalOptions.theme のみ編集します。未知のキーは保存時にフィルターされます。",
-      "theme_json_filtered": "フィルタ済みテーマ JSON",
-      "theme_json_invalid": "無効なテーマ JSON",
-      "theme_json_must_be_object": "テーマ JSON は JSON オブジェクトである必要があります",
-      "title": "XtermJS",
-      "transparent_background": "透明背景",
-      "transparent_hint": "コンテナ背景も透明な場合にのみ透明化を有効にしてください。",
-      "transparent_theme_hint": "テーマ背景はまだ不透明です。rgba(...) または hsla(...) を使用してください。"
     }
   },
   "status_settings": "ステータス表示設定",
@@ -1453,6 +1584,8 @@
     "close_tabs": "閉じる",
     "close_to_left": "左側",
     "close_to_right": "右側",
+    "close_above": "上側",
+    "close_below": "下側",
     "color_tab": "タブの色を変更",
     "default_color": "デフォルトの色",
     "disconnect": "接続が切断されました",
@@ -1462,7 +1595,23 @@
     "no_active_connection": "アクティブな接続はありません",
     "otp_invalid": "2FAコードが無効または期限切れです",
     "reconnecting": "接続が切断されました。再接続しています...",
+    "recoverable": {
+      "continue": "新しいタブで続行",
+      "description": "前回の離脱後も {{count}} 件のターミナルセッションが実行中です：",
+      "none_left": "復元可能なセッションはすでに処理されたか期限切れです",
+      "server_item": "{{name}}：{{count}} 件のセッション",
+      "terminate": "セッションを終了",
+      "terminate_failed": "セッションの終了に失敗しました。再試行してください",
+      "title": "復元可能なセッション"
+    },
     "rename_tab": "タブ名を変更",
+    "split": {
+      "down": "下に分割",
+      "left": "左に分割",
+      "menu": "ペイン分割",
+      "right": "右に分割",
+      "up": "上に分割"
+    },
     "resource_monitor": {
       "close": "リソースモニターを隠す",
       "load_error": "リアルタイムデータを読み込めませんでした",
@@ -1479,7 +1628,6 @@
       "use_regex": "正規表現を使用"
     },
     "server": "サーバー",
-    "settings_error": "xterm の設定を読み込めなかったため、既定の設定を使用します：{{message}}",
     "tabs": {
       "choose_server": "サーバーを選択",
       "connecting": "接続中...",
@@ -1495,7 +1643,37 @@
       "title": "ターミナルタブ"
     },
     "title": "ターミナル",
-    "title_with_sessions": "ターミナル - {{name}}（{{count}} セッション）"
+    "title_with_sessions": "ターミナル - {{name}}（{{count}} セッション）",
+    "waiting_agent": "エージェントの接続を待っています...",
+    "settings": {
+      "title": "ターミナル設定",
+      "font_family": "フォント",
+      "font_size": "フォントサイズ",
+      "decrease_font_size": "フォントサイズを縮小",
+      "increase_font_size": "フォントサイズを拡大",
+      "convert_eol": "EOL 変換を有効化",
+      "convert_eol_desc": "改行コード (\\n) を復帰＋改行 (\\r\\n) として扱います",
+      "background_url": "背景画像 / 動画 URL",
+      "background_url_placeholder": "https://example.com/bg.webp または .mp4 / .webm",
+      "clear_background": "クリア",
+      "background_offset_x": "背景の水平オフセット (X)",
+      "decrease_offset_x": "左へ移動",
+      "increase_offset_x": "右へ移動",
+      "background_offset_y": "背景の垂直オフセット (Y)",
+      "decrease_offset_y": "上へ移動",
+      "increase_offset_y": "下へ移動",
+      "background_scale": "背景の拡大率",
+      "decrease_scale": "縮小",
+      "increase_scale": "拡大",
+      "background_opacity": "背景の不透明度",
+      "decrease_opacity": "不透明度を下げる",
+      "increase_opacity": "不透明度を上げる",
+      "background_blur": "背景のぼかし",
+      "decrease_blur": "ぼかしを弱める",
+      "increase_blur": "ぼかしを強める",
+      "refresh_hint": "設定は即座に反映されますが、すでに出力された内容や一部のフォント描画にはページの再読み込みが必要な場合があります。",
+      "reset": "デフォルトに戻す"
+    }
   },
   "theme": {
     "active": "現在使用中",
@@ -1506,6 +1684,7 @@
     "default_no_config": "デフォルトテーマには設定オプションがありません。",
     "default_preview": "デフォルトテーマのプレビューはありません",
     "default_theme": "デフォルトテーマ",
+    "delete_active_warning": "テーマ「{{themeName}}」は現在使用中です。続行するとデフォルトテーマに切り替え、このテーマを削除します。この操作は取り消せません。",
     "delete_failed": "テーマの削除に失敗しました",
     "delete_success": "テーマの削除に成功しました",
     "delete_warning": "テーマ \"{{themeName}}\" を削除してもよろしいですか？この操作は取り消せません。",

@@ -1,5 +1,120 @@
 {
+  "adminNavigation": {
+    "operations": "Monitoring & operations",
+    "system": "System settings",
+    "security": "Account & security",
+    "site": "Site settings",
+    "general": "General settings",
+    "login": "Authentication",
+    "profile": "Profile",
+    "sessions": "Login sessions",
+    "pluginSettings": "Plugin settings",
+    "events": "Event notifications",
+    "pluginFeatures": "Plugin features",
+    "extensions": "Appearance & plugins"
+  },
+  "notificationUpgrade": {
+    "title": "Notification Channels Have Changed",
+    "description": "You upgraded from a version earlier than 1.6.0. Notification channels have undergone breaking changes. Please reconfigure and test your notification channels to ensure alerts are delivered.",
+    "acknowledge": "Got it",
+    "configure": "Configure channels"
+  },
+  "dashboardLayout": {
+    "workspace": "My dashboard",
+    "editing": "Edit layout",
+    "customize": "Customize",
+    "cards": "Select cards",
+    "selection": "{{count}} cards selected",
+    "reset": "Restore default layout",
+    "width": "Card width",
+    "height": "Card height",
+    "visibleNodes": "Visible nodes",
+    "visibleNodesCount": "Show {{count}} nodes",
+    "compact": "Standard",
+    "wide": "Wide",
+    "full": "Full row",
+    "short": "Compact",
+    "normal": "Standard",
+    "tall": "Tall",
+    "move": "Move {{name}}",
+    "hide": "Hide {{name}}",
+    "saved": "Dashboard layout saved",
+    "saveFailed": "Layout could not be saved. Please retry.",
+    "loadFailed": "Layout failed to load. Retry",
+    "empty": "No cards selected",
+    "cores": "CPU cores",
+    "ram": "Total memory",
+    "storage": "Total disk",
+    "capacityCount": "Configured capacity across {{count}} nodes",
+    "servers": "Manage servers",
+    "terminal": "Remote workbench",
+    "notifications": "Notifications",
+    "keyboard": "Press Space to pick up a card, arrow keys to move, Space to drop, or Escape to cancel.",
+    "picked": "Picked up {{name}}",
+    "moved": "{{name}} moved to position {{position}}",
+    "dropped": "Card dropped",
+    "cancelled": "Move cancelled",
+    "widgets": {
+      "overview": "Online overview",
+      "database": "Database usage",
+      "expiry": "Expiring soon",
+      "traffic": "24h traffic",
+      "cpu": "CPU ranking",
+      "memory": "Memory ranking",
+      "ping": "Network quality",
+      "resources": "Resource capacity",
+      "disk": "Disk pressure",
+      "shortcuts": "Quick actions"
+    }
+  },
+  "onboarding": {
+    "progress": "Quick tour · {{current}} / {{total}}",
+    "skip": "Skip tour",
+    "previous": "Previous step",
+    "next": "Next",
+    "finish": "Got it",
+    "save_failed": "Could not save tour progress. This tour may appear again next time.",
+    "install": {
+      "title": "Connect your first server",
+      "description": "No servers yet. Open Servers to add a node and connect it to Komari.",
+      "add_title": "Add a node and install the agent",
+      "add_description": "Create a node with this button, then use its deployment button to copy the install command. Run it on your server and wait for the agent to report online.",
+      "action": "Add node"
+    },
+    "workbench": {
+      "title": "Your remote workbench",
+      "description": "Your servers are ready. Open the workbench here, then choose a server from the terminal button to start a remote session.",
+      "files_title": "Manage files in one place",
+      "files_description": "The workbench also provides a file browser and editor for uploading, downloading and editing remote files. Choose a server from the workbench button to get started.",
+      "action": "Open workbench"
+    },
+    "notifications": {
+      "title": "Keep up with your servers",
+      "description": "Add and test a notification channel here so Komari can send alerts to your preferred service.",
+      "offline_title": "Know when a server goes offline",
+      "offline_description": "Configure offline alerts and their delay here to avoid noise from brief network interruptions.",
+      "rules_title": "Choose what to be notified about",
+      "rules_description": "General notifications let you configure other alert rules. Start by setting up a notification channel.",
+      "action": "Set up notifications"
+    },
+    "markets": {
+      "title": "Explore the theme market",
+      "description": "Browse themes here to change the look of your monitoring page. Installed themes can be managed from the Themes menu.",
+      "plugins_title": "Discover the plugin market",
+      "plugins_description": "Browse plugins to extend Komari. After installation, manage and configure them from the Plugins menu.",
+      "action": "Browse plugins"
+    },
+    "terminal": {
+      "title": "More behind each terminal tab",
+      "description": "Right-click a terminal tab to open its menu. You can rename, duplicate or color the tab, and close other sessions.",
+      "tools_title": "Files, search and monitoring",
+      "tools_description": "The same menu provides text search, terminal export, file management, the editor and resource monitoring. Dismiss this tour and right-click a tab to try it."
+    }
+  },
   "about": {
+    "dependency_scope": "Direct dependencies declared in project manifests; Web includes development dependencies and excludes its self-reference. Transitive dependencies are not included in these counts.",
+    "development_dependency": "Development dependency (manifest classification)",
+    "twemoji_notice": "Code: MIT; graphics: CC-BY-4.0; graphics unmodified",
     "ai": "The development process of the Komari project has been assisted by artificial intelligence tools. These tools are used for tasks such as code generation, refactoring, and debugging to improve development efficiency and code quality. All AI-generated code and suggestions have been reviewed and validated by human developers.",
     "open_source": "Komari is open source under the MIT license and is built using the following open source software:",
     "open_source_title": "Open Source Software License",
@@ -78,6 +193,8 @@
       "tokenPlaceholder": "Please enter Token",
       "trafficLimit": "Traffic Threshold",
       "trafficLimit_description": "Used for the homepage traffic progress bar, set to 0 B to disable.",
+      "trafficLimitInvalid": "Cannot parse the value. Supported formats: 100 GB / 512 MiB / 2T (max PB).",
+      "trafficLimitInvalidSave": "The traffic threshold cannot be parsed. Please fix it first.",
       "trafficLimitType": "Traffic Limit Type",
       "trafficLimitType_down": "Download Only",
       "trafficLimitType_max": "Max",
@@ -257,14 +374,6 @@
     "violet": "Violet",
     "yellow": "Yellow"
   },
-  "command_clipboard": {
-    "title": "Command Clipboard",
-    "add": "Add Command",
-    "edit": "Edit Command",
-    "delete": "Delete Command",
-    "error_loading": "Error loading commands: {{message}}",
-    "error_generic": "An error occurred"
-  },
   "file_manager": {
     "copy": "Copy",
     "copy_directory_unsupported": "Directory copy is not supported.",
@@ -304,9 +413,25 @@
       "column": "Column",
       "loading_agent": "Fetching file from agent...",
       "maximize": "Maximize",
-      "menu": { "edit": "Edit", "file": "File", "terminal": "Terminal", "view": "View" },
+      "menu": {
+        "edit": "Edit",
+        "file": "File",
+        "terminal": "Terminal",
+        "view": "View"
+      },
       "minimap": "Minimap",
       "no_symbols": "No symbols found",
+      "open_with": "Open With",
+      "open_with_modes": {
+        "audio": "Audio",
+        "error": "Error",
+        "image": "Image",
+        "office": "Office",
+        "pdf": "PDF",
+        "text": "Text",
+        "too_large": "Too Large",
+        "video": "Video"
+      },
       "outline": "Outline",
       "paste": "Paste",
       "preview_failed": "Unable to preview this file",
@@ -627,12 +752,6 @@
     "welcome_title": "Welcome to Komari"
   },
   "just_now": "Just now",
-  "loadAlert": {
-    "metric": "Metric",
-    "ratio": "Ratio",
-    "threshold_placeholder": "'80' for 80%",
-    "title": "Load Alert"
-  },
   "loading": "Loading",
   "log": {
     "title": "Log"
@@ -643,12 +762,39 @@
     "login_with_github": "Login with GitHub",
     "password": "Password",
     "password_placeholder": "Enter your password",
+    "request_failed": "Login failed. Please try again.",
     "title": "Login",
     "two_factor": "Two-Factor Authentication",
     "username": "Username"
   },
   "logs": {
-    "title": "Logs"
+    "title": "Logs",
+    "filter_all_types": "All types",
+    "filter_type": "Filter by type",
+    "search_placeholder": "Search message, IP or UUID",
+    "per_page": "Per page",
+    "showing": "Showing {{from}}–{{to}} of {{total}}",
+    "no_entries": "No log entries",
+    "load_failed": "Failed to load logs",
+    "empty": "No log entries yet",
+    "no_matches": "No matching logs",
+    "clear_filters": "Clear filters",
+    "detail_title": "Log detail",
+    "field_time": "Time",
+    "field_ip": "IP",
+    "field_uuid": "UUID",
+    "field_type": "Type",
+    "field_message": "Message",
+    "type": {
+      "info": "Info",
+      "warn": "Warning",
+      "error": "Error",
+      "login": "Login",
+      "logout": "Logout",
+      "terminal": "Terminal",
+      "renewal": "Renewal",
+      "unknown": "Unknown"
+    }
   },
   "market": {
     "add_source": "Add source",
@@ -747,9 +893,6 @@
     "general": {
       "title": "General Events"
     },
-    "load": {
-      "title": "Load"
-    },
     "offline": {
       "cooldown": "Cooldown Period",
       "full_title": "Offline Alerts Configuration",
@@ -784,6 +927,7 @@
     "config": "Configuration",
     "config_no_configurable_plugins": "No plugins with configuration items",
     "config_no_items": "This plugin has no configuration items",
+    "config_select_plugin": "Select a plugin on the left to configure",
     "config_save_failed": "Failed to save configuration",
     "config_saved": "Configuration saved",
     "config_saved_and_reloaded": "Configuration saved and plugin reloaded",
@@ -815,6 +959,16 @@
     "market_plugins": "plugins",
     "market_refresh_success": "Plugin sources refreshed",
     "market_reinstall": "Reinstall",
+    "market_category": "Plugin category",
+    "categories": {
+      "notification": "Notifications",
+      "monitoring": "Monitoring and alerts",
+      "network": "Network and domains",
+      "security": "Login and security",
+      "integration": "Data and integrations",
+      "utility": "System and utilities",
+      "uncategorized": "Uncategorized"
+    },
     "market_search": "Search plugins...",
     "market_update_required": "Komari update required",
     "market_uninstall_success": "Plugin uninstalled",
@@ -1284,6 +1438,8 @@
       "provider_fields": "Send Settings",
       "provider_fields_description": "Detailed settings for the information sending channel you choose",
       "provider_settings_fetch_failed": "Failed to load notification settings",
+      "channel_unavailable": "This notification channel is not currently registered.",
+      "unavailable": "Unavailable",
       "telegram": {
         "bot_token": "Telegram Bot Token",
         "chat_id": "Chat ID",
@@ -1413,26 +1569,6 @@
       "target": "Target database",
       "target_description": "Use local SQLite or send metric data to remote MariaDB / MySQL / PostgreSQL.",
       "title": "Monitoring database upgrade"
-    },
-    "xtermjs": {
-      "convert_eol": "Convert EOL",
-      "cursor_blink": "Cursor Blink",
-      "custom_css": "Custom CSS",
-      "custom_css_description": "Prefer a .terminal-page or .terminal-xterm-host prefix when writing rules.",
-      "font_family": "Font Family",
-      "font_size": "Font Size",
-      "reset_defaults": "Restore local defaults",
-      "scrollback": "Scrollback",
-      "terminal_padding": "Terminal Padding",
-      "theme_json": "Theme JSON",
-      "theme_json_description": "Only terminalOptions.theme is edited. Unknown keys are filtered on save.",
-      "theme_json_filtered": "Theme JSON filtered",
-      "theme_json_invalid": "Invalid theme JSON",
-      "theme_json_must_be_object": "Theme JSON must be a JSON object",
-      "title": "XtermJS",
-      "transparent_background": "Transparent Background",
-      "transparent_hint": "Enable transparency only if the container background is also transparent.",
-      "transparent_theme_hint": "Theme background is still opaque. Use rgba(...) or hsla(...)."
     }
   },
   "status_settings": "Status Settings",
@@ -1446,8 +1582,23 @@
     "disconnect": "Disconnected",
     "no_active_connection": "No active connection",
     "reconnecting": "Connection lost. Reconnecting...",
-    "settings_error": "Could not load xterm settings; using defaults: {{message}}",
+    "recoverable": {
+      "continue": "Continue in new tab",
+      "description": "{{count}} terminal session(s) are still running since you left:",
+      "none_left": "Recoverable sessions have already been handled or expired",
+      "server_item": "{{name}}: {{count}} session(s)",
+      "terminate": "End sessions",
+      "terminate_failed": "Failed to end sessions, please retry",
+      "title": "Recoverable Sessions"
+    },
     "server": "Server",
+    "split": {
+      "down": "Split Down",
+      "left": "Split Left",
+      "menu": "Split Pane",
+      "right": "Split Right",
+      "up": "Split Up"
+    },
     "clients_load_failed": "Failed to load servers",
     "title": "Terminal",
     "title_with_sessions": "Terminal - {{name}} ({{count}} sessions)",
@@ -1481,6 +1632,8 @@
     "close_tabs": "Close",
     "close_to_left": "Left",
     "close_to_right": "Right",
+    "close_above": "Above",
+    "close_below": "Below",
     "close_others": "Others",
     "close_tab": "Close Tab",
     "search": {
@@ -1490,6 +1643,36 @@
       "match_case": "Match Case",
       "use_regex": "Use Regular Expression",
       "close": "Close"
+    },
+    "waiting_agent": "Waiting for the agent to connect...",
+    "settings": {
+      "title": "Terminal Settings",
+      "font_family": "Font Family",
+      "font_size": "Font Size",
+      "decrease_font_size": "Decrease font size",
+      "increase_font_size": "Increase font size",
+      "convert_eol": "Enable EOL Conversion",
+      "convert_eol_desc": "Treat each line feed (\\n) as carriage return + line feed (\\r\\n)",
+      "background_url": "Background Image / Video URL",
+      "background_url_placeholder": "https://example.com/bg.webp or .mp4 / .webm",
+      "clear_background": "Clear",
+      "background_offset_x": "Background Horizontal Offset (X)",
+      "decrease_offset_x": "Decrease X offset",
+      "increase_offset_x": "Increase X offset",
+      "background_offset_y": "Background Vertical Offset (Y)",
+      "decrease_offset_y": "Decrease Y offset",
+      "increase_offset_y": "Increase Y offset",
+      "background_scale": "Background Scale",
+      "decrease_scale": "Decrease scale",
+      "increase_scale": "Increase scale",
+      "background_opacity": "Background Opacity",
+      "decrease_opacity": "Decrease opacity",
+      "increase_opacity": "Increase opacity",
+      "background_blur": "Background Blur",
+      "decrease_blur": "Decrease blur",
+      "increase_blur": "Increase blur",
+      "refresh_hint": "Settings take effect immediately; existing terminal output or certain font rendering effects may require refreshing the page to take effect.",
+      "reset": "Reset to Default"
     }
   },
   "theme": {
@@ -1501,6 +1684,7 @@
     "default_no_config": "The default theme has no configurable options.",
     "default_preview": "No preview for default theme",
     "default_theme": "Default Theme",
+    "delete_active_warning": "\"{{themeName}}\" is currently in use. Continuing will switch to the default theme and delete this theme. This action cannot be undone.",
     "delete_failed": "Theme deletion failed",
     "delete_success": "Theme deleted successfully",
     "delete_warning": "Are you sure you want to delete the theme \"{{themeName}}\"? This action cannot be undone.",
