@@ -1,13 +1,13 @@
 # Komari maintenance fork
 
-Based on upstream Komari **1.5.1**, commit `f0cc0fba38ce161935372633cae5248c934e2b23`.
+This development build merges upstream Komari **1.6.2** with the maintenance fork. It is not yet a published release.
 Maintained by [yinpengfei](https://github.com/yinpengfei). Upstream: [komari-monitor/komari](https://github.com/komari-monitor/komari).
 Original MIT license and copyright notices are retained.
 
 ## Repositories
 
 - [Server](https://github.com/yinpengfei/komari/tree/maint/1.5.1)
-- [Frontend](https://github.com/yinpengfei/komari-web/tree/maint/1.5.1), based on the upstream server release's `1.5.0-fix1` frontend.
+- [Frontend](https://github.com/yinpengfei/komari-web/tree/maint/1.5.1); the development upgrade additionally merges upstream 1.6.2.
 - [Agent](https://github.com/yinpengfei/komari-agent/tree/maint/1.5.1)
 - [Server releases](https://github.com/yinpengfei/komari/releases)
 - [Privacy review](https://github.com/yinpengfei/komari/blob/maint/1.5.1/PRIVACY_REVIEW.md)

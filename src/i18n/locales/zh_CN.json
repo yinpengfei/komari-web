@@ -1,9 +1,12 @@
 {
   "about": {
     "ai": "Komari 项目的开发过程得到了人工智能工具的辅助。这些工具被用于执行代码生成、重构和调试等任务，以提高开发效率和代码质量。所有由 AI 生成的代码和建议都经过了人类开发者的审查与验证。",
+    "dependency_scope": "统计各项目清单中声明的直接依赖；Web 包含开发依赖，不包含本项目的自引用。间接依赖不计入此清单，未声明不代表未被间接使用。",
+    "development_dependency": "开发依赖（按清单分类）",
     "open_source": "Komari 基于 MIT 协议开源，并使用了以下开源软件构建：",
     "open_source_title": "开源软件许可协议",
-    "readme_open_in_new_tab": "在新标签页中打开"
+    "readme_open_in_new_tab": "在新标签页中打开",
+    "twemoji_notice": "代码采用 MIT，图像采用 CC-BY-4.0；图像未修改"
   },
   "account": {
     "2fa_disabled": "双重身份验证已禁用",
@@ -78,6 +81,8 @@
       "tokenPlaceholder": "请输入 Token",
       "trafficLimit": "流量阈值",
       "trafficLimit_description": "用于首页流量进度条，设置为 0 B 禁用。",
+      "trafficLimitInvalid": "无法解析该数值，支持如 100 GB / 512 MiB / 2T（最大 PB）",
+      "trafficLimitInvalidSave": "流量阈值格式无法解析，请先修正",
       "trafficLimitType": "统计方式",
       "trafficLimitType_down": "仅下载",
       "trafficLimitType_max": "取最大",
@@ -160,6 +165,20 @@
       "traffic": "流量用量",
       "traffic_description": "Komari将会在服务器到达指定的流量使用百分比时发送通知，并以5%为梯度持续提醒。如果服务器没有设置流量阈值，不发送通知。设置为0禁用流量提醒。"
     }
+  },
+  "adminNavigation": {
+    "events": "事件通知",
+    "extensions": "外观与插件",
+    "general": "通用设置",
+    "login": "登录认证",
+    "operations": "监控与运维",
+    "pluginFeatures": "插件功能",
+    "pluginSettings": "插件设置",
+    "profile": "个人账户",
+    "security": "账号与安全",
+    "sessions": "登录会话",
+    "site": "站点设置",
+    "system": "系统设置"
   },
   "chart": {
     "addChart": "新增图表",
@@ -256,14 +275,6 @@
     "tomato": "番茄红",
     "violet": "紫罗兰",
     "yellow": "黄色"
-  },
-  "command_clipboard": {
-    "add": "添加命令",
-    "delete": "删除命令",
-    "edit": "编辑命令",
-    "error_generic": "发生错误",
-    "error_loading": "加载命令失败：{{message}}",
-    "title": "命令剪贴板"
   },
   "common": {
     "about": "关于",
@@ -411,6 +422,54 @@
     "viewChart": "查看24小时图表",
     "yesterday": "昨天"
   },
+  "dashboardLayout": {
+    "cancelled": "已取消移动",
+    "capacityCount": "{{count}} 台节点的配置容量",
+    "cards": "选择卡片",
+    "compact": "标准",
+    "cores": "CPU 核心",
+    "customize": "自定义",
+    "dropped": "卡片已放下",
+    "editing": "编辑布局",
+    "empty": "暂无卡片",
+    "full": "整行",
+    "height": "卡片高度",
+    "hide": "隐藏{{name}}",
+    "keyboard": "按空格键提起卡片，方向键移动，再按空格键放下，Escape 取消。",
+    "loadFailed": "布局加载失败，重试",
+    "move": "移动{{name}}",
+    "moved": "{{name}}移至第 {{position}} 位",
+    "normal": "标准",
+    "notifications": "通知配置",
+    "picked": "已提起{{name}}",
+    "ram": "总内存",
+    "reset": "恢复默认布局",
+    "saved": "仪表盘布局已保存",
+    "saveFailed": "保存失败，布局尚未保存，请重试。",
+    "selection": "已选择 {{count}} 张卡片",
+    "servers": "服务器管理",
+    "short": "紧凑",
+    "storage": "总磁盘",
+    "tall": "加高",
+    "terminal": "远程工作台",
+    "visibleNodes": "展示节点数",
+    "visibleNodesCount": "展示 {{count}} 台节点",
+    "wide": "加宽",
+    "widgets": {
+      "cpu": "CPU 使用排行",
+      "database": "数据库用量",
+      "disk": "磁盘压力",
+      "expiry": "到期提醒",
+      "memory": "内存使用排行",
+      "overview": "在线概览",
+      "ping": "网络质量",
+      "resources": "资源容量",
+      "shortcuts": "快捷操作",
+      "traffic": "24 小时流量"
+    },
+    "width": "卡片宽度",
+    "workspace": "我的仪表盘"
+  },
   "database_migration": {
     "after": "迁移后",
     "before": "迁移前",
@@ -519,6 +578,17 @@
       "minimap": "缩略图",
       "no_symbols": "未找到符号",
       "open_terminal_dock": "在底部打开终端",
+      "open_with": "打开方式",
+      "open_with_modes": {
+        "audio": "音频",
+        "error": "错误",
+        "image": "图片",
+        "office": "Office",
+        "pdf": "PDF",
+        "text": "文本",
+        "too_large": "过大",
+        "video": "视频"
+      },
       "outline": "大纲",
       "paste": "粘贴",
       "preview_failed": "无法预览此文件",
@@ -632,12 +702,6 @@
     "welcome_title": "欢迎使用 Komari"
   },
   "just_now": "刚刚",
-  "loadAlert": {
-    "metric": "监控项",
-    "ratio": "时间占比",
-    "threshold_placeholder": "百分比，例如80代表80%",
-    "title": "负载警报"
-  },
   "loading": "加载中...",
   "log": {
     "title": "日志"
@@ -648,12 +712,39 @@
     "login_with_github": "使用 GitHub 登录",
     "password": "密码",
     "password_placeholder": "请输入您的密码",
+    "request_failed": "登录失败，请重试。",
     "title": "登录",
     "two_factor": "双因素认证",
     "username": "用户名"
   },
   "logs": {
-    "title": "日志"
+    "clear_filters": "清除筛选",
+    "detail_title": "日志详情",
+    "empty": "还没有日志",
+    "field_ip": "IP",
+    "field_message": "消息",
+    "field_time": "时间",
+    "field_type": "类型",
+    "field_uuid": "UUID",
+    "filter_all_types": "全部类型",
+    "filter_type": "按类型筛选",
+    "load_failed": "日志加载失败",
+    "no_entries": "暂无日志",
+    "no_matches": "没有匹配的日志",
+    "per_page": "每页",
+    "search_placeholder": "搜索消息、IP 或 UUID",
+    "showing": "显示 {{from}}–{{to}}，共 {{total}} 条",
+    "title": "日志",
+    "type": {
+      "error": "错误",
+      "info": "信息",
+      "login": "登录",
+      "logout": "登出",
+      "renewal": "续费",
+      "terminal": "终端",
+      "unknown": "未知",
+      "warn": "警告"
+    }
   },
   "market": {
     "add_source": "添加源",
@@ -752,9 +843,6 @@
     "general": {
       "title": "通用事件"
     },
-    "load": {
-      "title": "负载通知"
-    },
     "offline": {
       "cooldown": "冷静期",
       "full_title": "离线通知设置",
@@ -766,6 +854,56 @@
       "title": "离线通知"
     },
     "title": "通知"
+  },
+  "notificationUpgrade": {
+    "acknowledge": "知道了",
+    "configure": "前往配置",
+    "description": "请注意通知渠道发生了破坏性变更，现有的通知配置可能无法正常工作。请前往通知渠道设置，重新配置并测试，以确保告警正常送达。",
+    "title": "破坏性变更"
+  },
+  "onboarding": {
+    "finish": "知道了",
+    "install": {
+      "action": "添加节点",
+      "add_description": "点击这里创建节点，再通过节点的部署按钮复制安装命令。在目标服务器上运行命令，等待 Agent 上报后，节点就会上线。",
+      "add_title": "添加节点，安装 Agent",
+      "description": "还没有服务器，先从「服务器」进入节点管理，为你的服务器添加一个节点。",
+      "title": "接入第一台服务器"
+    },
+    "markets": {
+      "action": "浏览插件",
+      "description": "在主题市场浏览主题，为监控页面更换外观。安装后可在「主题」菜单中管理。",
+      "plugins_description": "插件市场提供更多插件功能。安装后，可从「插件」菜单管理和配置插件。",
+      "plugins_title": "用插件扩展 Komari",
+      "title": "逛逛主题市场"
+    },
+    "next": "下一步",
+    "notifications": {
+      "action": "配置通知",
+      "description": "在这里添加并测试通知渠道，将告警发送到你常用的消息服务。",
+      "offline_description": "在离线通知中配置告警和延迟时间，减少短暂网络波动带来的打扰。",
+      "offline_title": "服务器离线，及时知晓",
+      "rules_description": "通用通知提供其他告警规则的配置入口。先设置好通知渠道，再按需配置规则。",
+      "rules_title": "按需配置通知规则",
+      "title": "让服务器主动通知你"
+    },
+    "previous": "上一步",
+    "progress": "快速指引 · {{current}} / {{total}}",
+    "save_failed": "指引记录保存失败，下次进入时可能会再次展示。",
+    "skip": "跳过指引",
+    "terminal": {
+      "description": "右键点击终端顶部的 Tab，即可打开更多功能菜单：重命名、复制会话、设置标签颜色，以及关闭其他会话。",
+      "title": "终端 Tab 还有更多功能",
+      "tools_description": "同一个右键菜单还提供文本搜索、导出终端内容、文件管理、编辑器和资源监控。关闭指引后，右键 Tab 试试吧。",
+      "tools_title": "文件、搜索与资源监控"
+    },
+    "workbench": {
+      "action": "打开工作台",
+      "description": "已有服务器，可以从这里打开工作台。点击工作台中的终端按钮并选择服务器，即可开始远程终端会话。",
+      "files_description": "工作台还提供文件浏览和编辑，可以上传、下载及编辑远程文件。点击工作台按钮选择服务器，就能进入文件工作区。",
+      "files_title": "文件管理也在这里",
+      "title": "试试远程工作台"
+    }
   },
   "operations": {
     "title": "运维",
@@ -786,6 +924,15 @@
     "title": "延迟监测"
   },
   "plugin": {
+    "categories": {
+      "integration": "数据与集成",
+      "monitoring": "监控与告警",
+      "network": "网络与域名",
+      "notification": "通知渠道",
+      "security": "登录与安全",
+      "uncategorized": "未分类",
+      "utility": "系统与工具"
+    },
     "config": "配置",
     "config_no_configurable_plugins": "没有带配置项的插件",
     "config_no_items": "该插件没有配置项",
@@ -794,6 +941,7 @@
     "config_saved_and_reloaded": "配置已保存，插件已重载",
     "config_saved_reload_failed": "配置已保存，但插件重载失败",
     "config_select_hint": "请选择要配置的插件",
+    "config_select_plugin": "请在左侧选择要配置的插件",
     "delete": "删除插件",
     "delete_confirm": "确定删除此插件？",
     "delete_confirm_desc": "插件目录及其配置将被移除。",
@@ -811,6 +959,7 @@
     "logs_load_failed": "加载日志失败",
     "manage": "插件管理",
     "market": "插件市场",
+    "market_category": "插件分类",
     "market_install": "安装",
     "market_install_success": "插件已安装",
     "market_installing": "安装中...",
@@ -1267,6 +1416,7 @@
     },
     "missing_required_fields": "请填写必填字段: {{fieldNames}}",
     "notification": {
+      "channel_unavailable": "当前通知渠道未注册。",
       "email": {
         "host": "SMTP 服务器",
         "password": "密码",
@@ -1299,7 +1449,8 @@
       "template_description": "Komari 将按照消息通知模板发送通知",
       "test_description": "发送测试消息",
       "test_title": "发送测试消息",
-      "title": "通知"
+      "title": "通知",
+      "unavailable": "不可用"
     },
     "settings_save_failed": "保存设置失败",
     "settings_saved": "设置已保存",
@@ -1418,26 +1569,6 @@
       "target": "目标数据库",
       "target_description": "选择本地 SQLite，或将指标数据写入远程 MariaDB / MySQL / PostgreSQL。",
       "title": "监控数据库升级"
-    },
-    "xtermjs": {
-      "convert_eol": "转换 EOL",
-      "cursor_blink": "光标闪烁",
-      "custom_css": "自定义 CSS",
-      "custom_css_description": "编写规则时，建议使用 .terminal-page 或 .terminal-xterm-host 作为前缀。",
-      "font_family": "字体族",
-      "font_size": "字号",
-      "reset_defaults": "恢复本地默认值",
-      "scrollback": "回滚行数",
-      "terminal_padding": "终端内边距",
-      "theme_json": "主题 JSON",
-      "theme_json_description": "这里只编辑 terminalOptions.theme。保存时会过滤未知键。",
-      "theme_json_filtered": "已过滤主题 JSON",
-      "theme_json_invalid": "主题 JSON 无效",
-      "theme_json_must_be_object": "主题 JSON 必须是 JSON 对象",
-      "title": "XtermJS",
-      "transparent_background": "透明背景",
-      "transparent_hint": "仅在容器背景也透明时启用透明效果。",
-      "transparent_theme_hint": "主题背景仍然不透明，请改用 rgba(...) 或 hsla(...)。"
     }
   },
   "status_settings": "状态显示设置",
@@ -1448,6 +1579,8 @@
     "2fa_code_prompt": "请输入 2FA 验证码: ",
     "2fa_prompt": "需要双因素认证。",
     "clients_load_failed": "服务器加载失败",
+    "close_above": "上方",
+    "close_below": "下方",
     "close_others": "其他",
     "close_tab": "关闭标签页",
     "close_tabs": "关闭",
@@ -1462,6 +1595,15 @@
     "no_active_connection": "没有活动连接",
     "otp_invalid": "2FA 验证码无效或已过期",
     "reconnecting": "连接已断开，正在重新连接...",
+    "recoverable": {
+      "continue": "在新标签页中继续",
+      "description": "自上次离开之后，还有 {{count}} 个终端会话在继续运行：",
+      "none_left": "可恢复的会话已在其他标签页处理或已过期",
+      "server_item": "{{name}} 共 {{count}} 个会话",
+      "terminate": "结束会话",
+      "terminate_failed": "结束会话失败，请重试",
+      "title": "可恢复的会话"
+    },
     "rename_tab": "重命名选项卡",
     "resource_monitor": {
       "close": "隐藏资源小窗",
@@ -1479,7 +1621,42 @@
       "use_regex": "正则表达式"
     },
     "server": "服务器",
-    "settings_error": "xterm 设置加载失败，已使用默认设置：{{message}}",
+    "settings": {
+      "background_blur": "背景模糊度",
+      "background_offset_x": "背景水平偏移 (X)",
+      "background_offset_y": "背景垂直偏移 (Y)",
+      "background_opacity": "背景不透明度",
+      "background_scale": "背景缩放",
+      "background_url": "背景图片 / 视频 URL",
+      "background_url_placeholder": "https://example.com/bg.webp 或 .mp4 / .webm",
+      "clear_background": "清空",
+      "convert_eol": "开启 EOL 转换",
+      "convert_eol_desc": "将每个换行符 (\\n) 视为回车加换行 (\\r\\n)",
+      "decrease_blur": "减小模糊度",
+      "decrease_font_size": "减小字号",
+      "decrease_offset_x": "向左偏移",
+      "decrease_offset_y": "向上偏移",
+      "decrease_opacity": "降低不透明度",
+      "decrease_scale": "缩小背景",
+      "font_family": "终端字体",
+      "font_size": "字体大小",
+      "increase_blur": "增大模糊度",
+      "increase_font_size": "增大字号",
+      "increase_offset_x": "向右偏移",
+      "increase_offset_y": "向下偏移",
+      "increase_opacity": "增加不透明度",
+      "increase_scale": "放大背景",
+      "refresh_hint": "设置即时生效；对于终端已输出的历史内容或部分字体渲染效果，可能需要刷新页面生效。",
+      "reset": "恢复默认",
+      "title": "终端设置"
+    },
+    "split": {
+      "down": "向下分屏",
+      "left": "向左分屏",
+      "menu": "分屏拆分",
+      "right": "向右分屏",
+      "up": "向上分屏"
+    },
     "tabs": {
       "choose_server": "选择服务器",
       "connecting": "正在连接...",
@@ -1495,7 +1672,8 @@
       "title": "终端选项卡"
     },
     "title": "终端",
-    "title_with_sessions": "终端 - {{name}}（{{count}} 个会话）"
+    "title_with_sessions": "终端 - {{name}}（{{count}} 个会话）",
+    "waiting_agent": "等待被控端连接..."
   },
   "theme": {
     "active": "当前使用",
@@ -1506,6 +1684,7 @@
     "default_no_config": "默认主题没有可配置选项。",
     "default_preview": "默认主题无预览",
     "default_theme": "默认主题",
+    "delete_active_warning": "主题 \"{{themeName}}\" 正在使用。继续删除将切换到默认主题，并删除此主题。此操作不可撤销。",
     "delete_failed": "主题删除失败",
     "delete_success": "主题删除成功",
     "delete_warning": "您确定要删除主题 \"{{themeName}}\" 吗？此操作不可撤销。",
